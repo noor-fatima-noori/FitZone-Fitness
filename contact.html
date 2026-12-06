@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | FitZone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">FitZone</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-info">
+            <p><strong>Email:</strong> asimasim4454782@gmail.com</p>
+            <p><strong>Opening Hours:</strong> Monday to Saturday, 8:00 AM - 10:00 PM</p>
+        </div>
+
+        <form class="contact-form" action="#" method="get">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+            <label for="service">Interested In</label>
+            <select id="service" name="service">
+                <option>Gym Training</option>
+                <option>Personal Training</option>
+                <option>Yoga Classes</option>
+                <option>Cardio Training</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+            <button type="submit" class="btn">Submit</button>
+        </form>
+        <p class="note">Note: This is a front-end demonstration form. It does not send or store registrations.</p>
+    </main>
+
+    <footer><p>&copy; 2026 FitZone Fitness Center. All rights reserved.</p></footer>
+</body>
+</html>
